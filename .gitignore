@@ -1,0 +1,7 @@
+node_modules/ (This folder is huge; Git shouldn't track it).
+
+.env (This contains your MongoDB password; keep it private).
+
+uploads/ (Usually, you don't upload user-generated images to the repo).
+
+dist/ or build/ (Compiled files).
