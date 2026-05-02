@@ -17,6 +17,7 @@ app.use('/api/courses', require('./routes/courseRoutes'));
 app.use('/api/ai', require('./routes/aiRoutes'));
 app.use('/api/upload', require('./routes/uploadRoutes'));
 app.use('/api/admin', require('./routes/adminRoutes'));
+app.use('/api/notifications', require('./routes/notificationRoutes'));
 
 // Make the "uploads" folder static (accessible to the browser/frontend)
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
